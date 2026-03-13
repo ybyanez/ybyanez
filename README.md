@@ -49,7 +49,7 @@ Honkai Impact 3rd · Genshin Impact · Animal Crossing · Bloodborne · Juegos L
 <img src="https://img.shields.io/badge/───────────────-💚?style=for-the-badge&color=b9e5c4" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💻_Frontend_Passionate-pink?style=for-the-badge&color=ffb6c1">
+  <img src="https://img.shields.io/badge/💻_Developer_Passionate-pink?style=for-the-badge&color=ffb6c1">
   <img src="https://img.shields.io/badge/🦖_Dino_Lover-rosybrown?style=for-the-badge&color=f4a5c7">
   <img src="https://img.shields.io/badge/🎮_Gamer_Heart-pink?style=for-the-badge&color=ffa6c9">
   <img src="https://img.shields.io/badge/🌸_Curious_Mind-lightpink?style=for-the-badge&color=fac7e1">
